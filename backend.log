@@ -1,0 +1,8 @@
+2025-11-09 14:00:49,963 - main - WARNING - Redis not available, using in-memory storage: Error 61 connecting to localhost:6379. Connection refused.
+2025-11-09 14:00:49,963 - main - INFO - CORS origins configured: ['http://localhost:5174', 'https://fb3e42e1-0500-492b-866c-85dfdb0eac5d-00-1sxxx6ka2rho2.spock.replit.dev', 'https://owllike-thatcher-unevanescently.ngrok-free.dev']
+INFO:     Started server process [14666]
+INFO:     Waiting for application startup.
+2025-11-09 14:00:49,966 - main - INFO - Starting SocialSync MCP Server
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:65093 - "GET /health HTTP/1.1" 200 OK
